@@ -384,3 +384,18 @@ def expand_selection(manager, selected):
         if folder.casefold() in managed:
             visit(folder)
     return chosen
+
+
+def selection_problems(manager, selected):
+    # Preview only: no files or selections are changed by the confirmation dialog.
+    valid, removed = set(selected), {}
+    managed = {entry["install_dir"].casefold() for entry in manager.installed.values()}
+    for folder in sorted(selected, key=str.casefold):
+        if folder.casefold() not in managed:
+            continue
+        try:
+            expand_selection(manager, {folder})
+        except ValueError as error:
+            valid.discard(folder)
+            removed[folder] = str(error)
+    return valid, removed
