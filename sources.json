@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {"id": "SCModKit", "github": "SC-Modding/SCModKit", "asset": "SCModKit-{version}.zip", "channel": "recommended"},
+    {"id": "SCMotion", "gitlab": "https://gitgud.io/gAmb1t/scmotion", "asset": "SCMotionv{version}-packed.zip"},
+    {"id": "BattleMotion", "gitlab": "https://gitgud.io/gAmb1t/battlemotion", "asset": "BattleMotionv{version}.zip"},
+    {"id": "GalleryMotion", "gitlab": "https://gitgud.io/gAmb1t/gallerymotion", "asset": "GalleryMotionv{version}.zip"},
+    {"id": "SCArmour", "gitlab": "https://gitgud.io/gAmb1t/scarmour", "asset": "SCArmourv{version}.zip"}
+  ]
+}
