@@ -48,3 +48,10 @@ the catalog. Only GitHub's and GitLab's public APIs are used, no account; set `G
 
 Adding a mod is one line in `sources.json`, so add only authors you trust: their releases go into the catalog
 without review. Tests: `python -B -m unittest discover tests`.
+
+## Stage catalog updates for review
+
+For VPS deployments, use `catalog_updater.py` with `config.example.json`.
+It builds a candidate in a separate directory, keeps previous releases
+available, and uses the live `mods/` layout. It does not publish to the live site.
+See [Catalog updater setup and publishing workflow](CATALOG_UPDATER.md).

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "base_catalog": "https://scmodding.ru/catalog.json",
+  "game_version": "0.15",
+  "sources": [
+    {
+      "id": "SCModKit",
+      "provider": "github",
+      "repo": "SC-Modding/SCModKit",
+      "asset": "SCModKit-{version}.zip",
+      "channel": "normal",
+      "promote": false
+    },
+    {
+      "id": "SCMotion",
+      "provider": "gitlab",
+      "project": "https://gitgud.io/gAmb1t/scmotion",
+      "asset": "SCMotionv{version}-packed.zip",
+      "channel": "normal",
+      "promote": false
+    },
+    {
+      "id": "BattleMotion",
+      "provider": "gitlab",
+      "project": "https://gitgud.io/gAmb1t/battlemotion",
+      "asset": "BattleMotionv{version}.zip",
+      "channel": "normal",
+      "promote": false
+    },
+    {
+      "id": "GalleryMotion",
+      "provider": "gitlab",
+      "project": "https://gitgud.io/gAmb1t/gallerymotion",
+      "asset": "GalleryMotionv{version}.zip",
+      "channel": "normal",
+      "promote": false
+    },
+    {
+      "id": "SCArmour",
+      "provider": "gitlab",
+      "project": "https://gitgud.io/gAmb1t/scarmour",
+      "asset": "SCArmourv{version}.zip",
+      "channel": "normal",
+      "promote": false
+    }
+  ]
+}
